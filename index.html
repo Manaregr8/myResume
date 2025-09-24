@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" class="h-full bg-gray-900 text-gray-100">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Resume Viewer</title>
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .pdf-frame {
+        width: 100%;
+        height: 100%;
+        border: none;
+        background: #0b0f13;
+      }
+    </style>
+  </head>
+  <body class="h-full">
+    <div class="h-screen flex flex-col">
+      <!-- Download button -->
+      <div class="absolute top-4 right-4 z-10">
+        <a href="Dizital Adda FullStack Development Course Curriculum (12 months).pdf"
+           download
+           class="px-4 py-2 rounded-md bg-green-600 hover:bg-green-500 text-white shadow">
+          Download Resume
+        </a>
+      </div>
+
+      <!-- PDF viewer -->
+      <main class="flex-1 bg-gradient-to-b from-gray-900 via-gray-950 to-black">
+        <iframe class="pdf-frame"
+                src="Dizital Adda FullStack Development Course Curriculum (12 months).pdf#toolbar=0"
+                title="Resume PDF"></iframe>
+      </main>
+    </div>
+  </body>
+</html>
